@@ -22,7 +22,8 @@
       "Bash(ls:*)",
       "Bash(KMP_DUPLICATE_LIB_OK=TRUE KMP_INIT_AT_FORK=FALSE uv run python:*)",
       "Bash(uv run:*)",
-      "Bash(CUDA_VISIBLE_DEVICES=\"\" uv run python:*)"
+      "Bash(CUDA_VISIBLE_DEVICES=\"\" uv run python:*)",
+      "Bash(dir:*)"
     ]
   },
   "spinnerTipsEnabled": false
