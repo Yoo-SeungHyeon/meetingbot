@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(uv add:*)",
+      "Bash(uv run python:*)",
+      "Bash(python -c:*)",
+      "Bash(where uv:*)",
+      "Bash(uv sync:*)",
+      "Bash(uv pip install:*)",
+      "Bash(uv pip:*)",
+      "Bash(pip index:*)",
+      "Bash(pip install:*)",
+      "Bash(powershell.exe -Command \"cd C:/Users/shyo2/Desktop/MeetingBot; uv run python -c \"\"from faster_whisper import WhisperModel; print\\(''Loading...''\\); m = WhisperModel\\(''./models/faster-whisper-large-v3-turbo-ct2'', device=''cpu'', compute_type=''int8''\\); print\\(''OK''\\)\"\"\")",
+      "Bash(powershell.exe -Command \"cd C:/Users/shyo2/Desktop/MeetingBot; uv run python -c ''from faster_whisper import WhisperModel; print\\(\"\"Loading...\"\"\\); m = WhisperModel\\(\"\"./models/faster-whisper-large-v3-turbo-ct2\"\", device=\"\"cpu\"\", compute_type=\"\"int8\"\"\\); print\\(\"\"OK\"\"\\)'' 2>&1\")",
+      "Bash(cmd.exe /c \"cd /d C:\\\\Users\\\\shyo2\\\\Desktop\\\\MeetingBot && uv run python test_model.py\")",
+      "Bash(PYTHONFAULTHANDLER=1 uv run python:*)",
+      "Bash(OMP_NUM_THREADS=1 CT2_USE_MKL=0 CT2_VERBOSE=1 uv run python:*)",
+      "Bash(..venvScriptspip list)",
+      "Bash(python -m pip list:*)",
+      "Bash(where:*)",
+      "Bash(ls:*)",
+      "Bash(KMP_DUPLICATE_LIB_OK=TRUE KMP_INIT_AT_FORK=FALSE uv run python:*)",
+      "Bash(uv run:*)",
+      "Bash(CUDA_VISIBLE_DEVICES=\"\" uv run python:*)"
+    ]
+  },
+  "spinnerTipsEnabled": false
+}
