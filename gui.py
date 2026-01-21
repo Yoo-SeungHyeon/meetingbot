@@ -176,7 +176,8 @@ class MeetingBotApp:
 
         except Exception as e:
             self._log(f"\n오류: {e}")
-            self.root.after(0, lambda: self._status_var.set(f"모델 오류: {e}"))
+            error_msg = str(e)  # 미리 문자열로 변환하여 저장
+            self.root.after(0, lambda msg=error_msg: self._status_var.set(f"모델 오류: {msg}"))
 
     def _on_models_ready(self):
         """모델 준비 완료 시 호출"""
@@ -299,7 +300,8 @@ class MeetingBotApp:
 
         except Exception as e:
             self._log(f"\n변환 오류: {e}")
-            self.root.after(0, lambda: self._on_transcribe_error(str(e)))
+            error_msg = str(e)  # 미리 문자열로 변환하여 저장
+            self.root.after(0, lambda msg=error_msg: self._on_transcribe_error(msg))
 
     def _on_transcribe_complete(self):
         """변환 완료 시 호출"""

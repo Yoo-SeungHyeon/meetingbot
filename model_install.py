@@ -81,7 +81,7 @@ def download_pyannote_model(hf_token: str | None = None) -> bool:
         # 모델 다운로드 (HuggingFace 캐시에 저장됨)
         Pipeline.from_pretrained(
             PYANNOTE_MODEL_ID,
-            token=token
+            use_auth_token=token
         )
 
         print("pyannote 모델 다운로드 완료!")
